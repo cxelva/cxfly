@@ -32,7 +32,7 @@
    "key": "dmghg",
    "name": "🍎融融🔹动漫",
    "type": 3,
-   "api": "../py/动漫.py",
+   "api": "./py/动漫.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
