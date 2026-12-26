@@ -315,7 +315,7 @@ class Spider(Spider):
 
                 bofang = bofang[:-1]
 
-                xianlu = 'Acfun专线'
+                xianlu = '番剧4k'
 
             else:
                 id = self.extract_middle_text(res, '"shareUrl":"', '"', 0)
@@ -325,7 +325,7 @@ class Spider(Spider):
                 
                 bofang = name + '$' + id
 
-                xianlu = 'Acfun专线'
+                xianlu = '番剧4k'
 
             videos.append({
                 "vod_id": did,
