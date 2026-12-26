@@ -111,11 +111,11 @@ class Spider(BaseSpider):
         return re.sub(r'\s+', ' ', s).strip()
 
     def _name(self, name):
-        """把源站分类名「体验新4k-❤️剧集❤️—试玩」收拾成「剧集4K」。"""
+        """把源站分类名 收拾成「剧集4K」。"""
         s = self._txt(name)
-        s = re.sub(r'^体验新\s*4[kK]\s*[-—－]?\s*', '', s)
-        s = re.sub(r'[-—－]?\s*试玩\s*$', '', s)
-        s = s.replace('❤️', '').replace('❤', '').strip(' -—－')
+        s = re.sub(r'^\s*4[kK]\s*[-—－]?\s*', '', s)
+        s = re.sub(r'[-—－]?\s*\s*$', '', s)
+        s = s.replace('', '').replace('❤', '').strip(' -—－')
         if not s:
             s = self._txt(name)
         if '4K' not in s and '4k' not in s:
@@ -202,7 +202,7 @@ class Spider(BaseSpider):
                 eps.append('%s$%s' % (self._txt(n) or ('第%d集' % (len(eps) + 1)), u))
             if eps:
                 nm = self._txt(froms[i]) if i < len(froms) else ''
-                nm = nm.replace('qijiyun4k', '奇迹云4K').replace('qijiyun', '奇迹云') or '奇迹云4K'
+                nm = nm.replace('qijiyun4k', '融融4K').replace('qijiyun', '融融') or '融融4K'
                 if nm in names:
                     nm = nm + str(i + 1)
                 names.append(nm)
