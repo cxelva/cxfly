@@ -111,11 +111,11 @@ class Spider(BaseSpider):
         return re.sub(r'\s+', ' ', s).strip()
 
     def _name(self, name):
-        """把源站分类名 收拾成「剧集4K」。"""
+        """把源站分类名"""
         s = self._txt(name)
         s = re.sub(r'^\s*4[kK]\s*[-—－]?\s*', '', s)
         s = re.sub(r'[-—－]?\s*\s*$', '', s)
-        s = s.replace('', '').replace('❤', '').strip(' -—－')
+        s = s.replace('', '').replace('', '').strip(' -—－')
         if not s:
             s = self._txt(name)
         if '4K' not in s and '4k' not in s:
