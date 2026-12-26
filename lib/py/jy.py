@@ -202,7 +202,7 @@ class Spider(BaseSpider):
                 eps.append('%s$%s' % (self._txt(n) or ('第%d集' % (len(eps) + 1)), u))
             if eps:
                 nm = self._txt(froms[i]) if i < len(froms) else ''
-                nm = nm.replace('qijiyun4k', '融融4K').replace('qijiyun', '融融') or '融融4K'
+                nm = nm.replace('qijiyun4k', '极影4K').replace('qijiyun', '极影') or '极影4K'
                 if nm in names:
                     nm = nm + str(i + 1)
                 names.append(nm)
