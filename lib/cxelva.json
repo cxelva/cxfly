@@ -346,22 +346,21 @@
         "url": "http://v.rbotv.cn"
       }
     },
+	   {
+      "key": "cy_gz",
+      "name": "🍎瓜子🔹APP",
+      "type": 3,
+            "api": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cxelva/cx/raw/py/瓜子影视.py?ref=master",
+            "filterable": 1,
+            "quickSearch": 1,
+            "searchable": 1,
+            "switchable": 1
+        },
         {
       "key": "cy_hhk4k",
       "name": "🍎好看🔹影视",
       "type": 3,
       "api": "csp_HaoHaoKan",
-      "jar": "./tt.jar",
-      "group": "影视",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-        {
-      "key": "cy_fengye",
-      "name": "🍎枫叶🔹影视",
-      "type": 3,
-      "api": "csp_FengYe",
       "jar": "./tt.jar",
       "group": "影视",
       "searchable": 1,
